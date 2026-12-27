@@ -1,0 +1,21 @@
+{
+  "name": "pebble-gemini",
+  "author": "You",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "displayName": "Ask Gemini",
+    "uuid": "a3f1490e-5ab0-4686-9f14-2f0d1deac74a",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["basalt", "chalk", "diorite", "emery", "flint", "gabbro"],
+    "capabilities": ["configurable"],
+    "watchapp": { "watchface": false },
+    "messageKeys": ["REQUEST_ID", "PROMPT", "RESET", "CHUNK", "CHUNK_INDEX", "CHUNK_COUNT", "ERROR"],
+    "resources": { "media": [] }
+  }
+}
