@@ -135,7 +135,9 @@ function ask(id, prompt) {
     if (id !== currentId) return;
     if (xhr.status !== 200) {
       console.log('Gemini HTTP ' + xhr.status + ': ' + xhr.responseText);
-      sendError(id, errorFor(xhr.status));
+      var hint = config.SEARCH && (xhr.status === 400 || xhr.status === 403 || xhr.status === 429)
+        ? ' Google Search needs billing; try turning it off.' : '';
+      sendError(id, errorFor(xhr.status) + hint);
       return;
     }
     var answer = '';

@@ -24,7 +24,7 @@ module.exports = [
         type: 'toggle',
         messageKey: 'SEARCH',
         label: 'Use Google Search',
-        description: 'For current events. May count against a separate quota or cost extra.',
+        description: 'For current events. Needs billing enabled on your API key (not in the free tier).',
         defaultValue: false
       }
     ]
